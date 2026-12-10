@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778705642358",
+    "project_id": "crm-app-974db",
+    "storage_bucket": "crm-app-974db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778705642358:android:50b219885ed18c32f41057",
+        "android_client_info": {
+          "package_name": "com.example.crm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSxK32U7zzTWdeRzrKEsYZeZeuD3PkIVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
